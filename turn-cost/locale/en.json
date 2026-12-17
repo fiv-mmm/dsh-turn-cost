@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Turn cost",
+    "description": "Shows per-turn costs and a session total including subagents, summed at each turn's actual Beijing peak/off-peak period and model using DeepSeek list prices and a schedule synced from official sources."
+  }
+}

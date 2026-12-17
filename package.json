@@ -1,0 +1,9 @@
+{
+  "name": "dsh-turn-cost-source",
+  "private": true,
+  "description": "Source repository for the local DSH turn cost plugin.",
+  "scripts": {
+    "test": "node tests/turn-cost-host.test.mjs && node tests/turn-cost-client.test.cjs",
+    "update-schedule": "node scripts/update-schedule.mjs"
+  }
+}
