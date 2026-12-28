@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-turn-cost",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Shows per-turn and per-session CNY cost estimates from DeepSeek list prices, with automatic Beijing peak/off-peak periods synced from official pricing and holiday notices.",
   "type": "module",
@@ -22,7 +22,7 @@
     "README.md"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.2"
+    "dsh": "^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {
